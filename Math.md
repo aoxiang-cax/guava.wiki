@@ -35,14 +35,14 @@ IntMath.checkedAdd(Integer.MAX_VALUE, Integer.MAX_VALUE); // throws ArithmeticEx
 ```
 ## Real-valued 方法
 IntMath LongMath和bigIntegerMath不仅包含一些处理整数的方法，还有一些将结果取整为整数的方法，方法接收一个枚举类型的RoudingMode，和JDK中的一样，包含一下值：
-* DOWN 向0方向舍入，向绝对值小的方向舍入
-* UP 远离0舍入，向绝对值大的方向舍入。
-* FLOOR 向负无穷方向舍入
-* CEILING 向正无穷方向舍入
-* UNNECESSARY 舍入是必须的，如果没有舍入，抛出ArithmeticException异常。
-* HALF_UP 四舍五入。5需要进位
-* HALF_DOWN 最近数字舍入 5是要舍的。
-* HALF_EVEN  银行家舍入，舍入到最近的偶数。
+* DOWN： 向0方向舍入，向绝对值小的方向舍入
+* UP： 远离0舍入，向绝对值大的方向舍入。
+* FLOOR： 向负无穷方向舍入
+* CEILING： 向正无穷方向舍入
+* UNNECESSARY： 舍入是必须的，如果没有舍入，抛出ArithmeticException异常。
+* HALF_UP：四舍五入。5需要进位
+* HALF_DOWN： 最近数字舍入 5是要舍的。
+* HALF_EVEN：  银行家舍入，舍入到最近的偶数。
 这些函数内部仅使用整数计算，sqrt的构造除外。
 
 |Operation|IntMath|LongMath|BigIntegerMath|
@@ -60,7 +60,7 @@ BigIntegerMath.sqrt(BigInteger.TEN.pow(99), RoundingMode.HALF_EVEN);
 提供了一些其他有用的方法
 
 |Operation|IntMath|LongMath|BigIntegerMath|
-|---|---|----|—---|
+|---|---|---|---|
 |最大公约数|gcd(int, int)|gcd(long, long)|In JDK: BigInteger.gcd(BigInteger)|
 |取余，非负，-5 mod 3 is 1|mod(int, int)|mod(long, long)|In JDK: BigInteger.mod(BigInteger)|
 |指数，可能溢出|pow(int, int)|pow(long, int)|In JDK: BigInteger.pow(int)|
@@ -78,4 +78,5 @@ BigIntegerMath.sqrt(BigInteger.TEN.pow(99), RoundingMode.HALF_EVEN);
 |roundToLong(double, RoundingMode)|舍入到long型，同上|
 |roundToBigInteger(double, RoundingMode)|舍入到BigInteger型，同上|
 |log2(double, RoundingMode)|取2为底的对数，比Math.log(double)快|
+
 
