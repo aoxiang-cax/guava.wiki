@@ -28,5 +28,5 @@ Guava项目包含了很多google的java项目所依赖的一些核心库：集�
 * I/O：简化I/O操作
 * Hashing:提供比Object.hashCode()更复杂的hash实现，包括布隆过滤器
 * 事件总线：在组件之间进行发布-订阅通信，不要求各组件之间彼此显式注册
-* Math: 提供jdk中没提供的一些数学方法
+* [Math](Math): 提供jdk中没提供的一些数学方法
 * 反射：实现java反射功能
