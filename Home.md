@@ -5,7 +5,7 @@ Guava项目包含了很多google的java项目所依赖的一些核心库：集�
   * [null的使用和避免](UsingAndAvoidingNull)：null是有歧义的，我们有时不知道返回值是空还是压根没有返回，因此在guava中，对空的处理是fast-fail的，尽可能的早把问题抛出，而不是盲目的接受null值并向下传递。
   * 前置条件[Predoctions](Predictions)：更简单的对程序里的前置条件进行判断
   * [通用对象方法](CommonObject)：简单的实现Object的方法，如hashCode(),toString()等。
-  * Ordering：流畅的Comparator类。
+  * [Ordering](ordering)：流畅的Comparator类。
   * Throwables：简化异常(Exception)和错误(Error)的传播和检查
 * 集合(Collections):对JDK集合的扩展，这是guava中最成熟和受欢迎的部分。
   * 不可变集合，用于防御性变成，常量集合和效率提高。
