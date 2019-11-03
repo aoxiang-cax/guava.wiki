@@ -28,7 +28,7 @@ possible.get(); // returns 5
 |---|---|
 |boolean isPresent()|当Optional不包含null值时返回true。|
 |T get()|返回Optional<T>包含的T类型，T一定是非空的，否则抛出IllegalStateException异常|
-|T or(T)|返回Optional<T>包含的T类型，如果Optional是empty的，返回指定的对象|
+|T or(T)|返回Optional<T>包含的T类型，如果Optional是empty的，返回指定的default|
 |T orNull()|返回Optional<T>包含的T类型，如果Optional是empty的，返回null，fromNullable的反向操作|
 |Set<T> asSet()|返回Optional中包含的T对象的Set，如果Optional是empty，返回empty的set。|
 
