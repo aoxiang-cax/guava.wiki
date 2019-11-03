@@ -2,7 +2,7 @@
 Guava项目包含了很多google的java项目所依赖的一些核心库：集合，缓存，基本类型，并发库，通用注解，字符串处理，输入输出等，每一个都在被google的开发者所使用。
 通过JavaDoc来学习并不是一个有效的学习方式，因此，这里提供来一个较为可读的文档来说明那些Guava中主要的特性。
 * 基本工具：让你更方便愉快的使用java语言
-  * null的使用和避免：null是有歧义的，我们有时不知道返回值是空还是压根没有返回，因此在guava中，对空的处理是fast-fail的，尽可能的早把问题抛出，而不是盲目的接受null值并向下传递。
+  * [null的使用和避免](UsingAndAvoidingNull)：null是有歧义的，我们有时不知道返回值是空还是压根没有返回，因此在guava中，对空的处理是fast-fail的，尽可能的早把问题抛出，而不是盲目的接受null值并向下传递。
   * 前置条件[Predoctions](Predictions)：更简单的对程序里的前置条件进行判断
   * [通用对象方法](CommonObject)：简单的实现Object的方法，如hashCode(),toString()等。
   * Ordering：流畅的Comparator类。
