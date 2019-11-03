@@ -2,6 +2,7 @@
 Ordering是guava的流式比较类，可以用来构建复杂的比较器用于对象集合中的比较。本质上讲，Ordering类不过是特殊的Comparator接口的实现，Ordering实现了一些依赖于Comparator的方法，Ordering提供了链式的方法来增强现有的比较器。
 # 构造
 由静态方法构造
+
 |method|description|
 |---|---|
 |natural|使用两个对象的自然顺序比较|
